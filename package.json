@@ -1,0 +1,18 @@
+{
+  "name": "pixelssuite-selenium-tests",
+  "version": "1.0.0",
+  "description": "Selenium automation tests for Pixelssuite",
+  "main": "tests/pixelssuiteSeleniumTest.js",
+  "scripts": {
+    "test": "mocha tests/pixelssuiteSeleniumTest.js --reporter spec",
+    "test:html": "mocha tests/pixelssuiteSeleniumTest.js --reporter mochawesome --reporter-options reportDir=reports/mochawesome-report,reportFilename=index,html=true,json=true"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.31.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.1",
+    "mochawesome": "^7.1.3"
+  }
+}
