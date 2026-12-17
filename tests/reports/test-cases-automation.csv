@@ -1,0 +1,9 @@
+Test Case ID,Test Scenario,Test Steps,Expected Result,Actual Result,Status
+TC01,Open homepage,Launch browser and open base URL,Homepage loads successfully,Homepage opened successfully,PASS
+TC02,Open Image Converter feature,Click Image Converter and confirm converter page opens,User is navigated to Image Converter page,Image Convert feature opened: https://www.pixelssuite.com/convert-image,PASS
+TC03,Detect upload control,Search for file input in page/iframe/shadow DOM,File upload input is available,Upload input found in main page,PASS
+TC04,Upload sample image,Attach sample image to upload input,Image is accepted for conversion,Image uploaded successfully,PASS
+TC05,Validate format routes,"Open convert-to-jpg, convert-to-png, convert-to-webp",All three routes are reachable and ready,"Image Converter routes verified: JPG, PNG, WEBP",PASS
+TC06,Trigger conversion,Click Convert button after upload,Conversion process is initiated,Convert button clicked,PASS
+TC07,Post-convert scope check,Record conversion trigger submission,Conversion trigger is submitted (download check excluded),Conversion trigger submitted (download check skipped by scope),PASS
+TC08,Negative validation without upload,Attempt convert without upload after refresh,Validation prompt appears,Validation shown when converting without upload,PASS

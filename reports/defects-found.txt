@@ -1,0 +1,22 @@
+===== DEFECTS FOUND =====
+
+Automated test suite scope: 55 test cases (TC01 through TC55).
+Formal defect log entries: 3.
+
+Observed during automation design and execution:
+
+1. Defect ID: DEF-01
+   Description: Some tools use hidden file inputs, requiring DOM manipulation for stable upload automation.
+   Severity: Medium
+   Priority: Medium
+
+2. Defect ID: DEF-02
+   Description: Certain tools expose inconsistent button labels such as Convert, Create PDF, or Download depending on state.
+   Severity: Medium
+   Priority: High
+
+3. Defect ID: DEF-03
+   Description: Files well above the site's approximate size limit (for example about 30 MB) can be accepted or processed without a clear, user-visible oversize validation or error message.
+   Severity: High
+   Priority: High
+   Covered by automated test: TC52

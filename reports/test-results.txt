@@ -1,0 +1,61 @@
+===== TEST RESULTS =====
+TC01 | PASS | Word to PDF page ready with file input/action control visible non
+TC02 | PASS | DOCX upload acknowledged — app showed validation or error
+TC03 | PASS | PDF to Word page ready with file input/action control visible non
+TC04 | PASS | PDF upload acknowledged — app showed validation or error
+TC05 | PASS | Image to PDF page ready with file input/create control visible non
+TC06 | PASS | Image upload followed by preview or download UI 
+TC07 | PASS | Validation shown without upload
+TC08 | PASS | Wrong file type feedback shown
+TC09 | PASS | Resize page ready with file input/resize control visible  non
+TC10 | PASS | Resize file input found
+TC11 | PASS | Resize upload followed by preview or download UI
+TC12 | PASS | Bulk resize page ready with file input/bulk action visible non
+TC13 | PASS | Image enlarger page ready with file input/enlarge control visible non
+TC14 | PASS | Validation shown on Resize without upload
+TC15 | PASS | Bulk resize shell verified with queue/upload control visible
+TC16 | PASS | Crop JPG page ready with file input/crop control visible
+TC17 | PASS | Crop JPG upload followed by tool output UI
+TC18 | PASS | Validation shown when cropping without file
+TC19 | PASS | Compress image page ready with file input/compress control visible
+TC20 | PASS | Compress upload followed by result or download UI
+TC21 | PASS | Validation shown when compressing without upload
+TC22 | PASS | Validation shown for non-image file on compressor
+TC23 | PASS | GIF compressor page ready with file input/compress control visible
+TC24 | PASS | Convert to PNG page ready with file input/convert control visible
+TC25 | PASS | Convert to PNG upload followed by result UI
+TC26 | PASS | Validation shown without upload on Convert to PNG
+TC27 | PASS | Convert to JPG page ready with file input/convert control visible
+TC28 | PASS | PDF editor page ready with meaningful editor/upload control visible
+TC29 | PASS | Meme generator UI surface verified
+TC30 | PASS | Homepage More navigation executed
+TC31 | PASS | Crop PNG page ready with file input/crop control visible
+TC32 | PASS | Crop WebP page ready with file input/crop control visible
+TC33 | PASS | PNG compressor page ready with file input/compress control visible
+TC34 | PASS | Convert to WebP page ready with file input/convert control visible
+TC35 | PASS | RGB, HSV, HSL, and CMYK buttons are visible
+TC36 | PASS | Rotate image UI verified
+TC37 | PASS | Flip image UI verified
+TC38 | PASS | Image to text UI verified
+TC39 | PASS | Crop PNG upload followed by tool output UI
+TC40 | PASS | Crop WebP upload followed by tool output UI
+TC41 | PASS | PNG compress upload followed by result UI
+TC42 | PASS | WebP convert upload followed by result UI
+TC43 | PASS | OCR upload followed by extract/result UI
+TC44 | PASS | Validation shown without upload on Image to Text
+TC45 | PASS | Validation shown without upload on Convert to WebP
+TC46 | PASS | Create PDF button visible and disabled before upload
+TC47 | PASS | Multiple image upload accepted on Image to PDF
+TC48 | PASS | Bulk resize accepted multiple files
+TC49 | PASS | PDF editor numeric field accepted value after upload
+TC50 | PASS | Rotate flow produced preview/download/result UI
+TC51 | PASS | OCR start flow produced result or feedback
+TC52 | FAIL | FAIL per DEF-03: no explicit oversize/size-limit message after ~30 MB upload (generic page text does not count)
+TC53 | PASS | Downloaded file detected: selenium
+TC54 | PASS | Flip flow produced preview/download/result UI
+TC55 | PASS | Meme generator accepted image and showed result surface
+
+===== SUMMARY =====
+PASS: 54
+FAIL: 1
+TOTAL EXECUTION TIME: 539.68 seconds

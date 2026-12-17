@@ -1,0 +1,4 @@
+SuiteTestCaseCount,DefectEntryCount,DefectID,Description,Severity,Priority,RelatedTestCase
+55,3,DEF-01,"Some tools use hidden file inputs, requiring DOM manipulation for stable upload automation.",Medium,Medium,
+55,3,DEF-02,"Certain tools expose inconsistent button labels such as Convert, Create PDF, or Download depending on state.",Medium,High,
+55,3,DEF-03,"Files well above the site's approximate size limit (for example about 30 MB) can be accepted or processed without a clear, user-visible oversize validation or error message.",High,High,TC52

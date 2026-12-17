@@ -1,0 +1,8 @@
+TC01 | PASS | Homepage opened successfully
+TC02 | PASS | Image Convert feature opened: https://www.pixelssuite.com/convert-image
+TC03 | PASS | Upload input found in main page
+TC04 | PASS | Image uploaded successfully
+TC05 | PASS | Image Converter routes verified: JPG, PNG, WEBP
+TC06 | PASS | Convert button clicked
+TC07 | PASS | Conversion trigger submitted (download check skipped by scope)
+TC08 | PASS | Validation shown when converting without upload
